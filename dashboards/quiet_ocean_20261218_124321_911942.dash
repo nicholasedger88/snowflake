@@ -1,0 +1,111 @@
+{
+  "spec_version": 2,
+  "spec_revision": 5,
+  "version": 2,
+  "title": "Git Workspace Test",
+  "hierarchies": {},
+  "filters": {},
+  "scopes": {},
+  "tabs": [
+    {
+      "order": 0,
+      "tab_id": "default",
+      "title": "Overview",
+      "tiles": [
+        {
+          "tile_id": "98f5eb3b-00b1-48cc-a2f9-8feed0ff3b11",
+          "type": "text",
+          "text": "# Git Workspace Test\nSynthetic data \u2014 no database objects required."
+        },
+        {
+          "tile_id": "da4b3dd1-b219-48d1-843b-306c97d67ace",
+          "title": "Demo data",
+          "type": "table",
+          "spec": {
+            "columns": [
+              {
+                "field": "CATEGORY",
+                "label": "Category"
+              },
+              {
+                "field": "AMOUNT",
+                "label": "Amount"
+              }
+            ]
+          },
+          "datasources": [
+            "demo"
+          ]
+        },
+        {
+          "tile_id": "c5a5e5dd-98c6-4fa0-9940-ebaf404ce1ee",
+          "title": "Amount by category",
+          "type": "chart",
+          "spec": {
+            "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+            "data": {
+              "name": "values"
+            },
+            "mark": "bar",
+            "encoding": {
+              "x": {
+                "field": "CATEGORY",
+                "type": "nominal"
+              },
+              "y": {
+                "field": "AMOUNT",
+                "type": "quantitative"
+              }
+            }
+          },
+          "datasources": [
+            "demo"
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "default": {
+      "meta": {
+        "default": true
+      },
+      "positions": {
+        "98f5eb3b-00b1-48cc-a2f9-8feed0ff3b11": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 2
+        },
+        "da4b3dd1-b219-48d1-843b-306c97d67ace": {
+          "x": 0,
+          "y": 2,
+          "w": 6,
+          "h": 4
+        },
+        "c5a5e5dd-98c6-4fa0-9940-ebaf404ce1ee": {
+          "x": 6,
+          "y": 2,
+          "w": 6,
+          "h": 4
+        }
+      }
+    }
+  },
+  "datasources": {
+    "demo": {
+      "type": "sql",
+      "columns": [
+        {
+          "name": "CATEGORY",
+          "type": "TEXT"
+        },
+        {
+          "name": "AMOUNT",
+          "type": "NUMBER"
+        }
+      ],
+      "sql": "SELECT column1 AS CATEGORY, column2 AS AMOUNT FROM VALUES ('A', 100), ('B', 150), ('C', 75) ORDER BY CATEGORY"
+    }
+  }
+}
