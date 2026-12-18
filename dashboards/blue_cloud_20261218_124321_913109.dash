@@ -1,21 +1,19 @@
 {
   "spec_version": 2,
   "spec_revision": 5,
-  "version": 2,
-  "title": "Git Workspace Test this is a change",
   "hierarchies": {},
-  "filters": {},
   "scopes": {},
+  "version": 2,
+  "title": "this change was in snowflake",
   "tabs": [
     {
-      "order": 0,
       "tab_id": "default",
       "title": "Overview",
       "tiles": [
         {
           "tile_id": "98f5eb3b-00b1-48cc-a2f9-8feed0ff3b11",
           "type": "text",
-          "text": "# Git Workspace Test\nSynthetic data \u2014 no database objects required."
+          "text": "# Git Workspace Test\nSynthetic data — no database objects required."
         },
         {
           "tile_id": "da4b3dd1-b219-48d1-843b-306c97d67ace",
@@ -65,6 +63,7 @@
       ]
     }
   ],
+  "filters": {},
   "layout": {
     "default": {
       "meta": {
@@ -107,5 +106,7 @@
       ],
       "sql": "SELECT column1 AS CATEGORY, column2 AS AMOUNT FROM VALUES ('A', 100), ('B', 150), ('C', 75) ORDER BY CATEGORY"
     }
-  }
+  },
+  "siArtifactId": "cd452e73-942c-4bb0-b2fa-782e3577f1bb",
+  "siArtifactIdempotencyKey": "660aaf77-bbb0-48b0-923c-4e2edd8f7d48"
 }
